@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" fill="none" stroke-linejoin="round">
+<defs>
+ <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0 48 24M0 24 48 0" stroke="#467798" opacity=".24"/></pattern>
+ <g id="drop" stroke="#a4f4cf" stroke-width="2"><path d="M0 0v14m-4-5h8m-9 6H5"/><ellipse rx="4" ry="2" fill="#11405c"/></g>
+ <g id="line">
+ <path d="M0 0l180 90" stroke="#61ded4" stroke-width="3"/>
+ <use href="#drop"/><use href="#drop" x="60" y="30"/><use href="#drop" x="120" y="60"/><use href="#drop" x="180" y="90"/>
+ </g>
+ <g id="level">
+ <path d="M30 151 306 13 570 145 294 283Z" stroke="#71b5e4" fill="#113d59" fill-opacity=".43"/>
+ <path d="M30 151v7l264 132 276-138v-7M294 283v7M90 121l264 132M210 61l264 132M96 184 372 46M228 250 504 112" stroke="#5893b7" opacity=".55"/>
+ <path d="M90 151 330 31" stroke="#79dd8b" stroke-width="6"/>
+ <use href="#line" x="90" y="151"/><use href="#line" x="150" y="121"/><use href="#line" x="210" y="91"/><use href="#line" x="270" y="61"/><use href="#line" x="330" y="31"/>
+ </g>
+</defs>
+<path fill="url(#grid)" d="M0 0H600V520H0Z"/>
+<path stroke="#669cc0" stroke-dasharray="4 6" d="M30 151v220M306 13v220M570 145v220M294 283v220"/>
+<use href="#level" y="220"/><use href="#level" y="110"/><use href="#level"/>
+<path d="M90 151v265l-48 24" stroke="#79dd8b" stroke-width="7"/>
+<g stroke="#cbffd0" stroke-width="3" fill="#15434a"><ellipse cx="90" cy="151" rx="7" ry="4"/><ellipse cx="90" cy="261" rx="7" ry="4"/><ellipse cx="90" cy="371" rx="7" ry="4"/></g>
+</svg>

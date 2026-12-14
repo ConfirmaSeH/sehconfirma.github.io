@@ -1,0 +1,27 @@
+.service-page .intro {background:radial-gradient(ellipse at 78% 44%,#103854,transparent 52%),var(--navy-950);color:white;padding:clamp(130px,12vw,190px) 0 74px}
+.service-page .intro-grid {display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:3%}
+.service-page h1 {font-size:clamp(42px,4.8vw,68px);margin-bottom:24px}
+.service-page h1 span {color:var(--green-400)}
+.service-page figure {margin:0}
+.service-page figcaption {text-align:center;font-size:12px;color:#b2cbde;letter-spacing:.05em}
+.service-page .scope {border-left:2px solid var(--green-500);padding-left:16px;color:#dae7f0;font-size:15px;margin-bottom:30px;max-width:510px}
+.service-page .row {display:grid;grid-template-columns:1fr 1.25fr;gap:32px;border-top:1px solid var(--line);padding:30px 0}
+.service-page .row h3 {font-size:23px;margin:0}
+.service-page .row p {margin:0;color:#425768}
+.service-page .row span {font-size:14px;color:var(--blue-600);margin-right:18px}
+.service-page .contact-copy p:not(.eyebrow),.service-page .contact-copy a {color:white}
+.service-page .contact-form label span,.service-page .contact-form .privacy-check span {font-size:13px!important;letter-spacing:0;text-transform:none}
+.service-page :focus-visible {outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:920px){
+.service-page .intro-grid,.service-page .row {grid-template-columns:1fr;gap:18px}
+.service-page figure {max-width:490px;margin:auto}
+.service-page .main-nav:not(.is-open){visibility:hidden}
+}
+@media(max-width:640px){
+.service-page h1 {font-size:clamp(33px,9.6vw,48px)}
+.service-page .intro {padding:116px 0 44px}
+.service-page .row h3 {font-size:20px}
+.service-page .contact-form {min-width:0;padding:19px}
+.service-page .contact-layout {grid-template-columns:minmax(0,1fr)}
+.service-page select {min-width:0}
+}
