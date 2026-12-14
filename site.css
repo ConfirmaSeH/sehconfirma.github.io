@@ -1,3 +1,11 @@
+.fire-service {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) 1fr;align-items:center;gap:4%;background:radial-gradient(circle at 80% 50%,var(--navy-800),var(--navy-950) 70%);color:white;border-radius:var(--radius-md);padding:clamp(24px,4vw,56px)}
+.fire-service h3 {font-size:clamp(28px,3vw,44px);margin-bottom:18px}
+.fire-service p:not(.eyebrow) {color:#d5e5ef;margin-bottom:26px}
+.fire-service img {width:100%;height:auto}
+@media(max-width:700px){
+  .fire-service {grid-template-columns:minmax(0,1fr);gap:24px}
+  .fire-service img {max-width:300px;justify-self:center}
+}
 :root {
   --navy-950: #061522;
   --navy-900: #081d30;
