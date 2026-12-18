@@ -18,6 +18,29 @@
   <link rel="preload" href="images/Imagen2-hero.jpg" as="image" fetchpriority="high">
   <link rel="canonical" href="https://sehconfirma.com.ar/">
   <link rel="stylesheet" href="site.css?v=2.1">
+  <style>
+    @media (min-width: 921px) and (max-width: 1200px) {
+      .main-nav { gap: 14px; }
+      .main-nav > a { font-size: 11px; }
+    }
+    @media (min-width: 921px) and (max-width: 1050px) {
+      .nav-campus span { display: none; }
+      .nav-campus { text-transform: capitalize; }
+      .main-nav { gap: 10px; }
+    }
+    @media (max-width: 920px) {
+      .main-nav { overflow-y: auto; justify-content: safe center; gap: clamp(14px, 3vh, 23px); }
+    }
+    .home-service { grid-column: 1 / -1; display: grid; grid-template-columns: 40% 1fr; align-items: stretch; overflow: hidden; border-radius: var(--radius-md); background: #e8f5ef; color: var(--navy-900); }
+    .home-service img { width: 100%; height: 100%; object-fit: cover; }
+    .home-service div { padding: clamp(24px, 4vw, 56px); }
+    .home-service h3 { font-size: clamp(26px, 3vw, 42px); margin-bottom: 18px; line-height: 1.1; }
+    .home-service .button { margin-top: 24px; }
+    @media (max-width: 700px) {
+      .home-service { grid-template-columns: minmax(0, 1fr); }
+      .home-service img { height: 180px; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -36,10 +59,11 @@
 
       <nav id="main-navigation" class="main-nav" aria-label="Navegación principal" data-menu>
         <a href="#soluciones">Soluciones</a>
+        <a href="home/">CONFIRMA HOME</a>
         <a href="#metodo">Cómo trabajamos</a>
         <a href="#cursos">Cursos</a>
         <a href="#confirma">Nosotros</a>
-        <a class="nav-campus" href="https://campus.sehconfirma.com.ar/">Ingresar al campus</a>
+        <a class="nav-campus" href="https://campus.sehconfirma.com.ar/"><span>Ingresar al </span>campus</a>
         <a class="button button-small" href="#contacto">Solicitar asesoramiento</a>
       </nav>
     </div>
@@ -151,6 +175,16 @@
             <ul><li>Uso de extintores</li><li>Seguridad en obra</li><li>Evacuación y primeros auxilios</li></ul>
             <a href="#cursos">Ver capacitaciones <span>→</span></a>
           </article>
+          <article class="home-service" data-reveal>
+            <img src="home/images/hero-building.png" width="1536" height="1024" alt="" loading="lazy">
+            <div>
+              <p class="eyebrow dark"><span></span>CONFIRMA HOME</p>
+              <h3>¿Qué hay que revisar en un edificio de viviendas?</h3>
+              <p>Desde los matafuegos hasta las luces de emergencia, relevamos los espacios comunes, ordenamos los vencimientos y capacitamos a vecinos y encargados para actuar ante una emergencia.</p>
+              <a class="button" href="home/">Conocé CONFIRMA HOME <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
           <article class="fire-service">
             <div>
               <p class="eyebrow"><span></span>Diseño y cálculo hidráulico</p>
@@ -250,7 +284,7 @@
           <input type="hidden" name="_subject" value="Nueva consulta desde sehconfirma.com.ar">
           <div class="field-row">
             <label><span>Nombre y apellido</span><input type="text" name="name" autocomplete="name" required></label>
-            <label><span>Empresa</span><input type="text" name="company" autocomplete="organization"></label>
+            <label><span>Empresa o consorcio</span><input type="text" name="company" autocomplete="organization"></label>
           </div>
           <div class="field-row">
             <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
@@ -259,7 +293,7 @@
           <label><span>¿En qué podemos ayudarte?</span>
             <select name="service" required>
               <option value="" selected disabled>Seleccioná una opción</option>
-              <option>Estudios técnicos</option><option>Planes de autoprotección</option><option>Proyectos contra incendios y cálculo hidráulico</option><option>Gestión ART</option><option>Capacitaciones y cursos</option><option>Asesoramiento integral</option><option>Otra consulta</option>
+              <option>Estudios técnicos</option><option>Planes de autoprotección</option><option>Proyectos contra incendios y cálculo hidráulico</option><option>CONFIRMA HOME · Edificios y consorcios</option><option>Gestión ART</option><option>Capacitaciones y cursos</option><option>Asesoramiento integral</option><option>Otra consulta</option>
             </select>
           </label>
           <label><span>Mensaje</span><textarea name="message" rows="4" placeholder="Contanos brevemente tu necesidad" required></textarea></label>
@@ -275,7 +309,7 @@
     <div class="shell footer-top">
       <a class="brand footer-brand" href="#inicio"><img src="images/Logo.png" alt="" width="500" height="500"><span class="brand-copy"><strong>Confirma</strong><small>Seguridad e Higiene</small></span></a>
       <p>Soluciones profesionales, procesos claros y tecnología aplicada a entornos de trabajo más seguros.</p>
-      <div class="footer-links"><div><strong>Navegación</strong><a href="#soluciones">Soluciones</a><a href="#metodo">Cómo trabajamos</a><a href="#cursos">Cursos</a></div><div><strong>Contacto</strong><a href="mailto:info@sehconfirma.com.ar">Email</a><a href="https://campus.sehconfirma.com.ar/">Campus online</a></div></div>
+      <div class="footer-links"><div><strong>Navegación</strong><a href="#soluciones">Soluciones</a><a href="home/">CONFIRMA HOME</a><a href="#metodo">Cómo trabajamos</a><a href="#cursos">Cursos</a></div><div><strong>Contacto</strong><a href="mailto:info@sehconfirma.com.ar">Email</a><a href="https://campus.sehconfirma.com.ar/">Campus online</a></div></div>
     </div>
     <div class="shell footer-bottom"><span>© <span data-year></span> Confirma SeH. Todos los derechos reservados.</span><span>Seguridad · Higiene · Medio Ambiente</span></div>
   </footer>
